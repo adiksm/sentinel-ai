@@ -1,0 +1,70 @@
+url,label,category,note
+# Isi kolom url. Jangan ubah label dan category. Hapus baris yang tidak bisa kamu verifikasi.,,,
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_small_business,"Toko, katering, jasa kecil dengan domain .com, .co.id atau .id; isi halaman normal (produk, kontak, jam buka)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_news_about_judi,"Berita tentang penggerebekan, hukum, atau bahaya judi online (artikel di situs berita, bukan situs judi)"
+,0,benign_gov_edu,"Situs pemerintah atau kampus (.go.id, .ac.id, .sch.id) yang sah"
+,0,benign_gov_edu,"Situs pemerintah atau kampus (.go.id, .ac.id, .sch.id) yang sah"
+,0,benign_gov_edu,"Situs pemerintah atau kampus (.go.id, .ac.id, .sch.id) yang sah"
+,0,benign_gov_edu,"Situs pemerintah atau kampus (.go.id, .ac.id, .sch.id) yang sah"
+,0,benign_gov_edu,"Situs pemerintah atau kampus (.go.id, .ac.id, .sch.id) yang sah"
+,0,benign_gov_edu,"Situs pemerintah atau kampus (.go.id, .ac.id, .sch.id) yang sah"
+,0,benign_gov_edu,"Situs pemerintah atau kampus (.go.id, .ac.id, .sch.id) yang sah"
+,0,benign_gov_edu,"Situs pemerintah atau kampus (.go.id, .ac.id, .sch.id) yang sah"
+,0,benign_login_normal,"Halaman login/daftar sah di domain sendiri (toko, bank, layanan) tanpa form kirim ke domain lain"
+,0,benign_login_normal,"Halaman login/daftar sah di domain sendiri (toko, bank, layanan) tanpa form kirim ke domain lain"
+,0,benign_login_normal,"Halaman login/daftar sah di domain sendiri (toko, bank, layanan) tanpa form kirim ke domain lain"
+,0,benign_login_normal,"Halaman login/daftar sah di domain sendiri (toko, bank, layanan) tanpa form kirim ke domain lain"
+,0,benign_login_normal,"Halaman login/daftar sah di domain sendiri (toko, bank, layanan) tanpa form kirim ke domain lain"
+,0,benign_login_normal,"Halaman login/daftar sah di domain sendiri (toko, bank, layanan) tanpa form kirim ke domain lain"
+,0,benign_login_normal,"Halaman login/daftar sah di domain sendiri (toko, bank, layanan) tanpa form kirim ke domain lain"
+,0,benign_login_normal,"Halaman login/daftar sah di domain sendiri (toko, bank, layanan) tanpa form kirim ke domain lain"
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_clean_landing,Situs judi yang halaman utamanya terlihat bersih dan hanya menampilkan judi di halaman daftar/promo
+,1,judol_hacked_gov,"Situs .go.id, .ac.id atau sekolah yang diretas dan memuat iklan judi"
+,1,judol_hacked_gov,"Situs .go.id, .ac.id atau sekolah yang diretas dan memuat iklan judi"
+,1,judol_hacked_gov,"Situs .go.id, .ac.id atau sekolah yang diretas dan memuat iklan judi"
+,1,judol_hacked_gov,"Situs .go.id, .ac.id atau sekolah yang diretas dan memuat iklan judi"
+,1,judol_hacked_gov,"Situs .go.id, .ac.id atau sekolah yang diretas dan memuat iklan judi"
+,1,judol_hacked_gov,"Situs .go.id, .ac.id atau sekolah yang diretas dan memuat iklan judi"
+,1,judol_login_gated,Situs judi yang konten judinya hanya terlihat setelah klik atau di halaman dalam
+,1,judol_login_gated,Situs judi yang konten judinya hanya terlihat setelah klik atau di halaman dalam
+,1,judol_login_gated,Situs judi yang konten judinya hanya terlihat setelah klik atau di halaman dalam
+,1,judol_login_gated,Situs judi yang konten judinya hanya terlihat setelah klik atau di halaman dalam
+,1,judol_login_gated,Situs judi yang konten judinya hanya terlihat setelah klik atau di halaman dalam
+,1,judol_login_gated,Situs judi yang konten judinya hanya terlihat setelah klik atau di halaman dalam
+,1,judol_short_domain,Situs judi dengan nama domain pendek atau tanpa kata kunci (contoh: ibarat nama merek)
+,1,judol_short_domain,Situs judi dengan nama domain pendek atau tanpa kata kunci (contoh: ibarat nama merek)
+,1,judol_short_domain,Situs judi dengan nama domain pendek atau tanpa kata kunci (contoh: ibarat nama merek)
+,1,judol_short_domain,Situs judi dengan nama domain pendek atau tanpa kata kunci (contoh: ibarat nama merek)
+,1,judol_short_domain,Situs judi dengan nama domain pendek atau tanpa kata kunci (contoh: ibarat nama merek)
+,1,judol_short_domain,Situs judi dengan nama domain pendek atau tanpa kata kunci (contoh: ibarat nama merek)

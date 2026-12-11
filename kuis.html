@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuis: literasi judi online</title>
+  <meta name="description" content="Sepuluh pertanyaan tentang cara kerja judi online, tanda tautan berbahaya, dan langkah yang tepat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/sentinel.css">
+</head>
+<body>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a href="home.html" class="wordmark" aria-label="Sentinel AI, beranda">Sentinel <span>AI</span></a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="home.html">Beranda</a>
+        <a href="index.html">Scanner AI</a>
+        <a href="edukasi.html">Edukasi</a>
+        <a href="kuis.html" aria-current="page">Kuis</a>
+        <a href="profil.html">Tim kami</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+    <nav class="menu" id="menu" aria-label="Navigasi seluler">
+      <a href="home.html">Beranda</a>
+      <a href="index.html">Scanner AI</a>
+      <a href="edukasi.html">Edukasi</a>
+      <a href="kuis.html" aria-current="page">Kuis</a>
+      <a href="profil.html">Tim kami</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="quiz" aria-labelledby="quiz-title">
+      <span class="eyebrow">Kuis edukasi</span>
+      <h1 id="quiz-title" class="sr-only">Kuis literasi judi online</h1>
+
+      <div id="quiz-active" aria-live="polite">
+        <div class="quiz-meta">
+          <span id="tracker">Pertanyaan 1 dari 10</span>
+          <span id="points">0 poin</span>
+        </div>
+        <div class="quiz-bar" aria-hidden="true"><div id="progress" style="width: 0%"></div></div>
+        <p class="question" id="question">Memuat pertanyaan…</p>
+        <div class="options" id="options"></div>
+      </div>
+
+      <div class="result-screen" id="result" hidden>
+        <span class="eyebrow">Hasil akhir</span>
+        <p class="score" id="finalScore">0</p>
+        <h2 id="resultTitle">Jangan menyerah</h2>
+        <p id="resultText"></p>
+        <div class="cta-row" style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px;">
+          <button class="btn" type="button" id="restart">Ulangi kuis</button>
+          <a class="btn-quiet" href="index.html">Kembali ke scanner</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Sentinel Project · XI RPL 2 · Denpasar</span>
+      <a href="home.html">Kembali ke beranda</a>
+    </div>
+  </footer>
+
+  <script src="js/page.js"></script>
+  <script>
+    (function () {
+      var QUIZ = [
+        {
+          question: "1. Apa tujuan utama dari sistem judi online (bandar)?",
+          options: [
+            "Memberikan hiburan yang adil bagi pemain",
+            "Membantu masyarakat mendapatkan penghasilan tambahan",
+            "Memanipulasi psikologis untuk menguras uang pemain",
+            "Meningkatkan keterampilan strategi pemain"
+          ],
+          correct: 2
+        },
+        {
+          question: "2. Istilah 'Gacor' yang sering diiklankan dalam judi online sebenarnya adalah...",
+          options: [
+            "Taktik manipulasi (kemenangan palsu) agar pemain terus deposit",
+            "Bukti bahwa situs tersebut terpercaya dan resmi",
+            "Sistem acak (RNG) yang sangat adil",
+            "Sertifikat keamanan dari pemerintah"
+          ],
+          correct: 0
+        },
+        {
+          question: "3. Apa dampak psikologis paling berbahaya dari kecanduan judol?",
+          options: [
+            "Menyebabkan rasa kantuk yang berlebihan",
+            "Memicu lonjakan dopamin semu yang berujung pada depresi kronis",
+            "Meningkatkan kecerdasan otak kanan",
+            "Membuat seseorang menjadi lebih santai dan tidak stres"
+          ],
+          correct: 1
+        },
+        {
+          question: "4. Apa ciri khas utama dari tautan (URL) judi online ilegal?",
+          options: [
+            "Berakhiran .go.id atau .edu",
+            "Memiliki desain website yang sangat sederhana",
+            "Hanya bisa dibuka menggunakan VPN di malam hari",
+            "Menggunakan angka acak dan kata manipulatif (vip, maxwin, 88)"
+          ],
+          correct: 3
+        },
+        {
+          question: "5. Mengapa banyak pemain sulit berhenti main judol meskipun sudah kalah banyak?",
+          options: [
+            "Terjebak 'Sunk Cost Fallacy' (penasaran dan ingin modalnya kembali)",
+            "Karena diwajibkan oleh admin situs",
+            "Karena permainannya sangat mendidik",
+            "Tidak ada game lain di internet"
+          ],
+          correct: 0
+        },
+        {
+          question: "6. Apa yang biasanya dilakukan situs judol ilegal terhadap data pribadi yang didaftarkan pemain?",
+          options: [
+            "Menyimpannya dengan sistem enkripsi tingkat militer",
+            "Menghapusnya secara otomatis setelah pemain logout",
+            "Menjualnya ke jaringan penipu lain atau pinjol ilegal",
+            "Melaporkannya ke pihak berwajib untuk dilindungi"
+          ],
+          correct: 2
+        },
+        {
+          question: "7. Apa kaitan erat antara Judi Online dan Pinjaman Online (Pinjol) ilegal?",
+          options: [
+            "Keduanya adalah program bantuan finansial",
+            "Tidak ada kaitan sama sekali di antara keduanya",
+            "Pemain judol sering terjerat pinjol ilegal untuk mencari modal berjudi",
+            "Keduanya dikelola oleh instansi resmi"
+          ],
+          correct: 2
+        },
+        {
+          question: "8. Jika temanmu menawari untuk mencoba judol 'sekali saja pakai uang kecil', tindakan paling tepat adalah...",
+          options: [
+            "Ikut main sekadar untuk menghargai teman",
+            "Menolak dengan tegas dan mengingatkannya tentang bahaya sistem bandar",
+            "Meminjam uang teman tersebut untuk modal awal",
+            "Menyuruhnya main sendiri dan meminta hasilnya"
+          ],
+          correct: 1
+        },
+        {
+          question: "9. Bagaimana algoritma AI Sentinel bekerja dalam mendeteksi link berbahaya?",
+          options: [
+            "Menghubungi pembuat website secara langsung",
+            "Membuka link tersebut satu per satu secara manual",
+            "Mengekstraksi fitur URL (panjang karakter, simbol, keyword) dan mencocokkan pola",
+            "Menebak secara acak menggunakan keberuntungan"
+          ],
+          correct: 2
+        },
+        {
+          question: "10. Langkah pertama yang harus segera dilakukan jika seseorang sudah terlanjur kecanduan judol adalah...",
+          options: [
+            "Meminjam uang untuk main terakhir kali agar menang",
+            "Menyembunyikan masalah ini dari siapapun karena malu",
+            "Pindah bermain ke situs judol lain yang katanya lebih gacor",
+            "Berhenti total, mengakui masalah, dan mencari dukungan keluarga atau profesional"
+          ],
+          correct: 3
+        }
+      ];
+
+      var LETTERS = ['A', 'B', 'C', 'D'];
+      var current = 0;
+      var score = 0;
+      var locked = false;
+      var timer = null;
+
+      var el = {
+        active: document.getElementById('quiz-active'),
+        result: document.getElementById('result'),
+        tracker: document.getElementById('tracker'),
+        points: document.getElementById('points'),
+        progress: document.getElementById('progress'),
+        question: document.getElementById('question'),
+        options: document.getElementById('options'),
+        finalScore: document.getElementById('finalScore'),
+        resultTitle: document.getElementById('resultTitle'),
+        resultText: document.getElementById('resultText'),
+        restart: document.getElementById('restart')
+      };
+
+      function render() {
+        locked = false;
+        var q = QUIZ[current];
+        el.tracker.textContent = 'Pertanyaan ' + (current + 1) + ' dari ' + QUIZ.length;
+        el.points.textContent = score + ' poin';
+        el.progress.style.width = (current / QUIZ.length * 100) + '%';
+        el.question.textContent = q.question;
+        el.options.textContent = '';
+
+        q.options.forEach(function (text, i) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'option';
+          var letter = document.createElement('span');
+          letter.className = 'letter';
+          letter.textContent = LETTERS[i];
+          var label = document.createElement('span');
+          label.textContent = text;
+          b.append(letter, label);
+          b.addEventListener('click', function () { choose(i); });
+          el.options.appendChild(b);
+        });
+      }
+
+      function choose(index) {
+        if (locked) return;
+        locked = true;
+        var q = QUIZ[current];
+        var buttons = el.options.querySelectorAll('.option');
+        buttons.forEach(function (b) { b.disabled = true; });
+
+        if (index === q.correct) {
+          buttons[index].classList.add('correct');
+          score += 10;
+        } else {
+          buttons[index].classList.add('wrong');
+          buttons[q.correct].classList.add('correct');
+        }
+        el.points.textContent = score + ' poin';
+
+        timer = setTimeout(function () {
+          current++;
+          if (current < QUIZ.length) render();
+          else showResult();
+        }, 1500);
+      }
+
+      function showResult() {
+        el.active.hidden = true;
+        el.result.hidden = false;
+        el.progress.style.width = '100%';
+
+        var target = score;
+        var shown = 0;
+        el.finalScore.textContent = '0';
+        var step = setInterval(function () {
+          shown = Math.min(target, shown + 2);
+          el.finalScore.textContent = String(shown);
+          if (shown >= target) clearInterval(step);
+        }, 30);
+
+        if (score === 100) {
+          el.resultTitle.textContent = 'Sempurna';
+          el.resultText.textContent = 'Kamu memiliki pemahaman yang sangat baik tentang bahaya judi online. Jadilah contoh bagi orang di sekitarmu.';
+        } else if (score >= 70) {
+          el.resultTitle.textContent = 'Kerja bagus';
+          el.resultText.textContent = 'Pertahanan digitalmu sudah kuat. Tetap waspada dan hindari jebakan manipulasi bandar.';
+        } else {
+          el.resultTitle.textContent = 'Jangan menyerah';
+          el.resultText.textContent = 'Mari tingkatkan lagi literasi digitalmu. Menghindari judi online dimulai dari memahami cara kerjanya.';
+        }
+        el.restart.focus();
+      }
+
+      el.restart.addEventListener('click', function () {
+        clearTimeout(timer);
+        current = 0;
+        score = 0;
+        el.result.hidden = true;
+        el.active.hidden = false;
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "out": "model_judol_v2.pkl",
+  "synthetic": false,
+  "sklearn": "1.9.1",
+  "rows_total": 309,
+  "rows_train": 247,
+  "rows_test": 62,
+  "metrics": {
+    "n_test": 62,
+    "accuracy": 0.9516,
+    "precision_judol": 1.0,
+    "recall_judol": 0.9,
+    "f1_judol": 0.9474,
+    "false_positive_rate": 0.0,
+    "roc_auc": 0.9927,
+    "brier_score": 0.0407,
+    "confusion_matrix": {
+      "tn": 32,
+      "fp": 0,
+      "fn": 3,
+      "tp": 27
+    },
+    "numeric_feature_importance": {
+      "keyword_hits": 2.039,
+      "url_length": 1.671,
+      "digit_ratio": 1.6194,
+      "risky_tld": 1.5133,
+      "digit_count": 0.8338,
+      "domain_entropy": 0.7887,
+      "hostname_length": 0.7122,
+      "domain_hyphens": 0.5966,
+      "path_length": 0.5431,
+      "subdomain_depth": 0.0974,
+      "symbol_count": 0.0277,
+      "is_ip": 0.0064
+    }
+  }
+}

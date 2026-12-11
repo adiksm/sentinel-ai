@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scanner AI: periksa tautan</title>
+  <meta name="description" content="Periksa tautan mencurigakan dengan Sentinel. Hasil berisi skor, temuan, dan alasan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/sentinel.css">
+</head>
+<body>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a href="home.html" class="wordmark" aria-label="Sentinel AI, beranda">Sentinel <span>AI</span></a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="home.html">Beranda</a>
+        <a href="index.html" aria-current="page">Scanner AI</a>
+        <a href="edukasi.html">Edukasi</a>
+        <a href="kuis.html">Kuis</a>
+        <a href="profil.html">Tim kami</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+    <nav class="menu" id="menu" aria-label="Navigasi seluler">
+      <a href="home.html">Beranda</a>
+      <a href="index.html" aria-current="page">Scanner AI</a>
+      <a href="edukasi.html">Edukasi</a>
+      <a href="kuis.html">Kuis</a>
+      <a href="profil.html">Tim kami</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap page-intro" aria-labelledby="scan-title">
+      <span class="eyebrow">Scanner AI</span>
+      <h1 id="scan-title">Periksa tautan</h1>
+      <p class="lead">Tempelkan tautan yang ingin kamu periksa. Sentinel tidak membuka halaman di perangkatmu, hanya server analisis yang mengambil isinya.</p>
+
+      <form class="scan" id="scanForm" novalidate>
+        <div class="field" style="flex: 1; min-width: 0;">
+          <label for="urlInput" class="sr-only">Tautan yang akan diperiksa</label>
+          <input class="input" type="text" id="urlInput" name="url" placeholder="contoh.com/alamat" autocomplete="off" spellcheck="false" aria-describedby="scanError">
+        </div>
+        <button class="btn" type="submit" id="scanBtn">Periksa tautan</button>
+      </form>
+      <p class="alert" id="scanError" role="alert" hidden></p>
+
+      <div class="quick" aria-label="Uji coba cepat">
+        <span class="quick-label">Uji coba cepat</span>
+        <div class="quick-list">
+          <button class="btn-quiet btn-sm" type="button" data-test="aman">Coba link aman</button>
+          <button class="btn-quiet btn-sm" type="button" data-test="bahaya">Coba link bahaya</button>
+        </div>
+      </div>
+
+      <section class="result" id="result" hidden data-tone="" aria-live="polite" aria-label="Hasil pemeriksaan">
+        <div class="result-head">
+          <span class="verdict" data-role="verdict">–</span>
+          <span class="pct" data-role="pct">–</span>
+        </div>
+        <div class="meter" aria-hidden="true"><div class="meter-fill"></div></div>
+        <div class="url-view" data-role="url"></div>
+        <dl class="scores">
+          <div><dt>Skor URL</dt><dd data-role="url-score">–</dd></div>
+          <div><dt>Skor isi situs</dt><dd data-role="content-score">–</dd></div>
+          <div><dt>Keyakinan</dt><dd data-role="confidence">–</dd></div>
+        </dl>
+        <p class="critical" data-role="critical" hidden></p>
+        <p class="summary" data-role="summary"></p>
+        <div class="findings">
+          <h3>Temuan</h3>
+          <ul class="list" data-role="findings"></ul>
+        </div>
+        <div class="deep" data-role="deep" hidden>
+          <div class="findings"><h3>Halaman yang diperiksa</h3></div>
+          <ul class="list deep-pages" data-role="pages"></ul>
+        </div>
+        <p class="result-sub" data-role="source"></p>
+      </section>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Cara kerja</span>
+          <h2 id="how-title">Tiga lapis pemeriksaan</h2>
+        </div>
+        <div class="grid-3">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h3>Struktur alamat</h3>
+            <p>Panjang, jumlah angka dan simbol, domain tingkat atas yang berisiko, serta kata kunci seperti slot, gacor dan depo.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h3>Isi halaman</h3>
+            <p>Teks, formulir, dan tujuan kirim data. Formulir yang meminta PIN, OTP atau nomor kartu ke domain asing ditandai kritis.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h3>Perilaku tampilan</h3>
+            <p>Sentinel membandingkan tampilan desktop dan seluler untuk mendeteksi halaman yang hanya menampilkan konten judi kepada pengunjung tertentu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="feed-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Riwayat</span>
+          <h2 id="feed-title">Pemeriksaan terakhir</h2>
+        </div>
+        <div class="callout">
+          <p>Riwayat pemeriksaan belum tersedia. Hasil disimpan hanya di perangkatmu selama halaman ini dibuka, dan tidak dikirim ke server kami.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Sentinel Project · XI RPL 2 · Denpasar</span>
+      <a href="edukasi.html">Pelajari lebih lanjut</a>
+    </div>
+  </footer>
+
+  <script src="js/analyze.js"></script>
+  <script src="js/page.js"></script>
+  <script src="js/scanner.js"></script>
+</body>
+</html>

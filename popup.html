@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentinel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Sentinel<em>AI</em></div>
+    <div class="status" id="status" role="status"><i></i><span>memeriksa…</span></div>
+  </header>
+
+  <section class="current">
+    <div class="label">Halaman aktif</div>
+    <div class="url" id="curUrl">—</div>
+    <button class="btn" id="scanBtn">Pindai Halaman Ini <span>→</span></button>
+  </section>
+
+  <section class="result" id="result" hidden>
+    <div class="label">Laporan analisis</div>
+    <div class="badge" id="badge"></div>
+    <div class="meter"><span>Indikasi Judol</span><strong id="pct">0%</strong></div>
+    <div class="bar"><div id="fill"></div></div>
+    <div class="scores" id="scores">
+      <div><span>Skor URL</span><b id="sUrl">–</b></div>
+      <div><span>Skor isi situs</span><b id="sContent">–</b></div>
+      <div><span>Keyakinan</span><b id="sConf">–</b></div>
+    </div>
+    <p class="summary" id="summary"></p>
+    <div id="signalsWrap" hidden><div class="label">Yang dilakukan halaman</div><ul id="signals"></ul></div>
+    <div id="pagesWrap" hidden><div class="label">Halaman yang diperiksa</div><ul id="pages"></ul></div>
+    <div class="label">Temuan</div>
+    <ul id="reasons"></ul>
+    <div class="src" id="src"></div>
+  </section>
+
+  <section class="manual">
+    <div class="label">Cek tautan lain</div>
+    <div class="row">
+      <input id="manual" aria-describedby="manualErr" type="text" placeholder="Tempel URL di sini…" autocomplete="off" spellcheck="false">
+      <button class="btn small" id="manualBtn">Cek</button>
+    </div>
+    <p class="hint" id="manualErr" role="alert" hidden></p>
+  </section>
+
+  <footer>
+    <label><input type="checkbox" id="autoScan"><span>Pindai otomatis tiap halaman</span></label>
+    <label title="Membaca isi setiap halaman yang kamu buka. Butuh izin akses situs."><input type="checkbox" id="deepAuto"><span>Baca halaman dari tab (lebih akurat, butuh izin situs)</span></label>
+    <label><input type="checkbox" id="notify"><span>Notifikasi jika berbahaya</span></label>
+    <label class="strong" title="Mengalihkan tab ke halaman peringatan bila skor server ≥ 75%. Berlaku untuk pemindaian otomatis dan manual."><input type="checkbox" id="autoBlock"><span>Blokir otomatis situs berbahaya (≥ 75%)</span></label>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

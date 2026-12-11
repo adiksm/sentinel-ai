@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentinel - Situs Diblokir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <main class="card">
+    <div class="label">Peringatan Sentinel</div>
+    <h1>Situs ini diblokir</h1>
+    <p class="lead">Sentinel mendeteksi indikasi kuat situs judi online atau penipuan. Membuka situs ini bisa menguras saldo atau mencuri data pribadimu.</p>
+
+    <div class="score"><span class="label">Skor indikasi</span><strong id="score">–</strong></div>
+    <div class="bar"><div id="fill"></div></div>
+
+    <div class="label">Alamat</div>
+    <div class="url" id="target">—</div>
+
+    <div class="label">Indikator terdeteksi</div>
+    <ul id="reasons"></ul>
+
+    <div class="actions">
+      <button class="btn" id="back">Kembali ke Tempat Aman <span>←</span></button>
+      <button class="btn ghost" id="proceed">Tetap Lanjutkan (Risiko Ditanggung Sendiri)</button>
+    </div>
+  </main>
+  <script src="blocked.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+url,label
+# Isi dengan kasus sulit yang sudah kamu label. Contoh jenis yang perlu dicakup:
+# - toko kecil atau UMKM yang sah (label 0)
+# - berita tentang penggerebekan judi atau edukasi judol (label 0)
+# - situs .go.id atau .ac.id yang diretas dan memuat iklan judi (label 1)
+# - halaman yang hanya menampilkan judi setelah login atau pada halaman dalam (label 1)
+# - situs judi yang tampil bersih di halaman utama (label 1)
